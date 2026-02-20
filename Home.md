@@ -1,4 +1,7 @@
-Welcome to the SCADA wiki!
+Welcome to the OT wiki!
+Operational Technology
+
+
 - **[[What is SCADA]]**
 - **[[Core Functions]]**  
 - **[[Core Components]]**
