@@ -1,5 +1,4 @@
-Welcome to the OT wiki!
-Operational Technology
+Welcome to the SCADA wiki!
 
 
 - **[[What is SCADA]]**
