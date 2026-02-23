@@ -9,13 +9,46 @@ SCADA systems are widely used in:
 - Transportation infrastructure
 ---
 
-SCADA is a system of hardware and software components. The hardware is feeding data into a computer with SCADA software installed on it. The computer processes the data, then records and logs the event into a file stored on a hard disk or sends it to a printer. A SCADA system can also warn when conditions are dangerous. 
+### How It Works
 
-SCADA allows organizations to get, monitor, and process data in real time, also allowingthem to interact with motors, pumps, sensors, and valves. It also records all the events in log files.
+A SCADA system includes both **hardware and software**.
 
-Most of the actions made by SCADA are then performed by Remote Terminal Units (RTUs) and Programmable Logic Controllers (PLCs)
+- Field devices collect data from machines and equipment.
+- The data is sent to a computer running SCADA software.
+- The software processes the data and shows it to operators.
+- Events are recorded in log files for tracking and analysis.
+- If something abnormal happens, the system can generate alarms.
 
-To understand how they works lets get a real environment
-If we have different industrial systems like: Water Pump, Elevator, Thermostat Centrifuge, to control each system we need RTUs and PLCs which are used to control and monitor these systems, RTUs and PLC are controlled by centrilized controller called SCADA to interact with the SCADA you have to use an HMI
+---
+
+### What Can SCADA Control?
+
+SCADA allows operators to interact with equipment such as:
+
+- Motors
+- Pumps
+- Sensors
+- Valves
+- Industrial machines
+
+Most of the physical control is performed by **RTUs (Remote Terminal Units)** and **PLCs (Programmable Logic Controllers)**, which receive instructions and manage the actual devices.
+
+---
+
+---
+
+### Real-World Example
+
+Imagine a facility with:
+
+- A water pump
+- An elevator
+- A thermostat
+- A centrifuge
+
+Each system is controlled by PLCs or RTUs.
+All of them are connected to a centralized SCADA system.
+
+Operators use an **HMI (Human-Machine Interface)** to monitor what is happening and send commands when needed.
 
 
