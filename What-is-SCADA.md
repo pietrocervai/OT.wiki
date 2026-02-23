@@ -35,8 +35,6 @@ Most of the physical control is performed by **RTUs (Remote Terminal Units)** an
 
 ---
 
----
-
 ### Real-World Example
 
 Imagine a facility with:
