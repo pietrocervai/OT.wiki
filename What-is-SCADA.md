@@ -1,4 +1,4 @@
-**Supervisory Control and Data Acquisition (SCADA)** is a control system architecture used by industrial organizations to **monitor, manage, and control** industrial processes, machines, and entire plants.
+**SCADA (Supervisory Control and Data Acquisition)** is a control system architecture used by industrial organizations to **monitor, manage, and control** industrial processes, machines, and entire plants.
 
 SCADA systems are widely used in:
 
