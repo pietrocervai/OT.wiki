@@ -34,4 +34,24 @@ The **MTU** is the central control system of SCADA
 It usually includes a computer running SCADA software and network connections
 
 The MTU:
-- Communi
+- Communicates with RTUs and PLCs
+- Processes incoming data
+- Sends control commands
+- Shares information with other systems
+
+---
+## Human-Machine Interface (HMI)
+
+The **HMI** allows operators to interact with the SCADA system
+
+Through the HMI, and operator can:
+- Monitor machine inputs and outputs
+- View real-time system status
+- Trac performance indicators (KPIs)
+- Control equipment
+
+HMIs can be computer monitors, industrial touchscreens, tablets, or screens built into machines
+
+---
+
+## Communication Network
