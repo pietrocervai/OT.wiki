@@ -55,3 +55,13 @@ HMIs can be computer monitors, industrial touchscreens, tablets, or screens buil
 ---
 
 ## Communication Network
+The communication network connects all components of the SCADA system
+
+- Links RTUS, PLCs, and the MTU
+- Transfers data in both directions
+- Enables remote monitoring and control
+
+Communication happens through:
+- Fiber optic cables
+- Twisted pair cables
+- Wireless connections
