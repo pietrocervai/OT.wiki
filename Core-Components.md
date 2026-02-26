@@ -16,6 +16,18 @@ They:
 RTUs are usually used in systems that cover large areas, like power grids or water distribution systems
 
 ---
+## Programmable Logic Controllers (PLCs)
+**PLCs** are small industrial computers used to directly control machines and processes
+
+They:
+- Read inputs from sensors (temperature, pressure, speed level, ect.)
+- Process the data using programmable logic
+- Send outputs to devices (start, stop, open, close, adjust speed)
+
+PLCs can handle real-time control at the local level, while SCADA supervises the whole system
+
+
+---
 ## Master Terminal Unit (MTU)
 
 The **MTU** is the central control system of SCADA  
