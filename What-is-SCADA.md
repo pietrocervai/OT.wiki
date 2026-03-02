@@ -18,6 +18,7 @@ A SCADA system includes both **hardware and software**.
 - The software processes the data and shows it to operators.
 - Events are recorded in log files for tracking and analysis.
 - If something abnormal happens, the system can generate alarms.
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/753e83c3-5700-4a8e-ae06-4cb4f1d1c968" />
 
 ---
 
